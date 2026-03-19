@@ -85,9 +85,10 @@ export function ResultCard({
             </h4>
             <CopyButton text={result.description} label="설명" />
           </div>
-          <div className="bg-muted/50 p-3 rounded-lg text-sm whitespace-pre-wrap">
-            {result.description}
-          </div>
+          <div
+            className="bg-muted/50 p-3 rounded-lg text-sm [&_h2]:text-base [&_h2]:font-semibold [&_h2]:mt-4 [&_h2]:mb-2 [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:my-2 [&_li]:my-1 [&_table]:w-full [&_table]:border-collapse [&_td]:border [&_td]:border-border [&_td]:px-3 [&_td]:py-2 [&_tr:first-child]:bg-muted [&_strong]:font-semibold"
+            dangerouslySetInnerHTML={{ __html: result.description }}
+          />
         </div>
 
         <Separator />
